@@ -1,0 +1,37 @@
+// components/stock-tracker.tsx
+import React from 'react';
+import { TrendingUp } from 'lucide-react';
+
+const StockTracker: React.FC = () => {
+  return (
+    <div>
+      <h1 className="flex items-center gap-2 text-2xl font-semibold tracking-tight text-neutral-900">
+        <TrendingUp className="h-6 w-6 text-emerald-600" />
+        {"JekiStock - Vibing"}
+      </h1>
+      {/* rest of code here */}
+    </div>
+  );
+};
+
+export default StockTracker;
+
+// app/page.tsx
+import React from 'react';
+import StockTracker from '../components/stock-tracker';
+
+export const metadata = {
+  title: "JekiStock - Vibing",
+  description: "Track global and IDX stocks with a clean UI. Detailed charts or simplified last price view.",
+};
+
+const Home: React.FC = () => {
+  return (
+    <div>
+      <StockTracker />
+      {/* rest of code here */}
+    </div>
+  );
+};
+
+export default Home;
